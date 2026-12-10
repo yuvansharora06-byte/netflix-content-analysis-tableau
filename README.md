@@ -1,2 +1,2 @@
-# netflix-content-analysis-tableau
+# Netflix-content-analysis-tableau
 
